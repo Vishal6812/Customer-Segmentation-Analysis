@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Customer Segmentation is the process of dividing customers into different groups based on their purchasing behavior, demographics, and spending patterns.
+Customer Segmentation is the process of dividing customers into different groups based on their purchasing behaviour, demographics, and spending patterns.
 
 In this project, K-Means Clustering is used to identify distinct customer segments. These segments help businesses understand customer behavior and create targeted marketing strategies.
 
